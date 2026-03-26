@@ -1,0 +1,24 @@
+{
+    "name": "losthost/robokassa-payment",
+    "description": "PHP library for Robokassa payment system integration",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "losthost\\RobokassaPayment\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2"
+    },
+    "authors": [
+        {
+            "name": "Petr Ioannidis",
+            "email": "pio@pio.su"
+        }
+    ],
+    "minimum-stability": "beta",
+    "require-dev": {
+        "phpunit/phpunit": "12.5.14"
+    }
+}

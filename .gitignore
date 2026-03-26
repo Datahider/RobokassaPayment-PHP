@@ -1,0 +1,5 @@
+
+/vendor/
+/nbproject/
+/test/.phpunit.result.cache
+/test/secrets.php
